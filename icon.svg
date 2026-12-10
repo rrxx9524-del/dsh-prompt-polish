@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AI prompt polish">
+  <defs>
+    <linearGradient id="dpp-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f8fe0"/>
+      <stop offset="1" stop-color="#1266b3"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角底板 -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#dpp-g)"/>
+  <!-- 左侧：三行文字条（大白话草稿） -->
+  <g fill="#ffffff" opacity="0.92">
+    <rect x="11" y="19" width="20" height="3.4" rx="1.7"/>
+    <rect x="11" y="26.5" width="15" height="3.4" rx="1.7"/>
+    <rect x="11" y="34" width="18" height="3.4" rx="1.7"/>
+    <rect x="11" y="45" width="13" height="3.4" rx="1.7" opacity="0.55"/>
+  </g>
+  <!-- 右侧：四角星（改写后的火花） -->
+  <path d="M45 12.5c0.9 4.6 2.9 6.6 7.5 7.5-4.6 0.9-6.6 2.9-7.5 7.5-0.9-4.6-2.9-6.6-7.5-7.5 4.6-0.9 6.6-2.9 7.5-7.5z" fill="#ffffff"/>
+  <path d="M47 33.5c0.55 2.8 1.75 4 4.55 4.55-2.8 0.55-4 1.75-4.55 4.55-0.55-2.8-1.75-4-4.55-4.55 2.8-0.55 4-1.75 4.55-4.55z" fill="#ffffff" opacity="0.72"/>
+  <!-- 底部：输出箭头（写入输入框） -->
+  <path d="M35 47.5h13.5M44.6 43.4l4.1 4.1-4.1 4.1" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+</svg>

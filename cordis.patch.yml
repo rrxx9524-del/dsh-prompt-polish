@@ -1,0 +1,9 @@
+# dsh-prompt-polish —— 提示词优化 bundle
+#
+# Host 半边提供 /api/dsh-prompt-polish/optimize（复用宿主 llm 服务，不新建请求系统）；
+# Client 半边在 conversation.composer.dock 里注册一行「AI 优化」控件。
+#
+# 行 id 与包名分开：id 是 Loader 的行标识，name 必须是真实包名（cordis 按 name import）。
+- insert:
+    - id: dsh-prompt-polish
+      name: dsh-prompt-polish

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI prompt polish",
+    "description": "Adds a diamond button to the composer toolbar: one click rewrites your rough text into a clear prompt, another click restores the original. Settings let you choose which model rewrites it and whether it reads the last few conversation turns (off by default). Nothing is ever sent automatically."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "dsh-prompt-polish",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "对话输入框下方的一键 AI 提示词优化：把大白话改写成清晰可执行的提示词，结果可编辑、可撤回原文，永不自动发送。",
+  "license": "MIT",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
